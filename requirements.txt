@@ -1,0 +1,2 @@
+# No third-party Python packages needed (stdlib only) - keeps RAM/CPU low on Termux.
+# Optional Termux helpers (pkg install): termux-api   (battery info, termux-open)
